@@ -1,0 +1,334 @@
+/*universal margin and padding set to 0*/
+*{
+	margin: 0;
+	padding: 0;
+	box-sizing: border-box;
+}
+
+/*body CSS*/
+body{
+	width: 100%;
+}
+
+/* navbar*/
+
+#navbar{
+	display: flex;
+	align-items: center;
+	justify-content: center;
+}
+
+/*navbar li was targeted to set a different style*/
+#navbar li{
+	list-style: none;
+	padding: 0 20px;
+}
+
+#navbar li a{
+	text-decoration: none;
+	font-size: 20px;
+	font-weight: 600;
+	color: #373737 ;
+	font-family: Arial;
+	transition: 0.3s ease;
+
+}
+
+/*hover was targeted for h0ver effect*/
+#navbar li a:hover{
+	font-size: 30px;
+	transition: 0.5s;
+	color: #F32929;
+
+}
+
+/*body*/
+/*heading and paragraph styles for different headings*/
+h4{
+	font-size: 46px;
+}
+
+h2{
+	font-size: 30px;
+	line-height: 54px;
+	color: red;
+}
+
+h1{
+	font-size: 45px;
+	line-height: 64px;
+	color: #222;
+}
+
+p{
+	font-size: 18px;
+	color: #222;
+	margin: 15px 0 20px 0;
+}
+
+#body{
+	display: flex;
+	padding: 0 30px;
+	margin-top: 3cm;
+	flex-direction: row;
+}
+
+
+
+#body button{
+	font-size: 20px;
+	color: #088178;
+	border: 4;
+	padding: 14px 60px 14px 60px;/*top left bottom right*/
+	font-weight: 700;
+	border-radius: 14px;
+	cursor: pointer;
+	transition: 0.3s;
+}
+
+/*hover effect*/
+#body button:hover{
+	background: #6EBD7E;
+	color: white;
+}
+
+#body button a{
+	text-decoration: none;
+}
+
+.f1{
+	text-align: center;
+	font-family: "Georgia";
+	font-size: 50px;
+	font-weight: 600;
+	background-image: url('../images/image9.png');
+	padding: 40px 20px;
+	margin: 20px 20px;
+}
+
+
+.section-p1{
+	padding: 20px 20px ;
+}
+
+#feature{
+	display: flex;
+	justify-content: space-between;
+	flex-wrap: wrap;
+}
+
+
+.feature-box{
+	width: 300px;
+	text-align: center;
+	padding: 20px 3px;/*top to bottom and left to right*/
+	box-shadow: 20px 20px 34px #C9C9CA;
+	border: 2px solid #cce7d0;
+	border-radius: 24px;
+	cursor: pointer;
+	transition: 0.3s ease;
+	margin: 10px 0px;
+	background-color: white;
+
+}
+
+.feature-box:hover{
+	box-shadow: 20px 20px 34px rgba(0, 0, 0, 0.6);
+}
+
+
+h6{
+	font-size: 20px;
+	margin-top: -0.5cm;
+	padding: 9px 8px 6px 8px;
+	line-height: 1;
+	border-radius: 14px;
+	color: #088178;
+	background-color: #fddde4 ;
+}
+
+#email{
+	margin: 20px;
+	padding: 20px 50px;
+	display: flex;
+	justify-content: space-between;
+	flex-wrap:wrap;
+	align-items: center;
+/*background image inserted with url*/
+	background-image: url("D:/Information system/Coursework/course work 3/image4.png");
+	background-color: #FCFFD8;
+}
+
+#email .form{
+	display: flex;
+	width: 40%;
+
+}
+
+#email p span{
+	color: #142EFF;
+}
+
+#email input{
+	height: 50px;
+	padding: 0 40px;
+	font-size: 14px;
+	width: 100%;
+	border: 1px solid transparent;
+	border-radius: 4px;
+	outline: none;
+	border-top-right-radius: 0;
+	border-bottom-right-radius: 0;
+}
+
+#email button{
+	font-size: 20px;
+	color: #fff;
+	background-color: #088178;
+	border: 0;
+	padding: 3px 50px ;/*top left*/
+	font-weight: 700;
+	border-radius:4px;
+	border-top-left-radius: 0;
+	border-bottom-left-radius: 0;
+	cursor: pointer;
+}
+
+/*footer section*/
+.fa {
+  padding: 20px;
+  font-size: 400px;
+  width: 50px;
+  text-align: center;
+  text-decoration: none;
+  margin: 5px 2px;
+}
+
+.fa:hover {
+    opacity: 0.7;
+}
+
+.fa-facebook {
+  background: #3B5998;
+  color: white;
+}
+
+.fa-twitter {
+  background: #55ACEE;
+  color: white;
+}
+
+.fa-pinterest {
+  background: #cb2027;
+  color: white;
+}
+
+.fa-instagram {
+  background: #125688;
+  color: white;
+}
+
+
+footer {
+	display: flex;
+	flex-wrap: wrap;
+	justify-content: space-between;
+}
+
+footer .logo{
+	margin-top: -1.5cm;
+}
+
+footer .col{
+	display: flex;
+	flex-direction: column;
+	align-items: flex-start;
+	margin-bottom: 20px;
+
+}
+
+footer .cola{
+	display: flex;
+	flex-direction: column;
+	align-items: flex-start;
+	margin-bottom: 20px;
+	margin-top: 3.7cm;
+	align-items: center;
+
+}
+
+footer .colb{
+	display: flex;
+	flex-direction: column;
+	align-items: flex-start;
+	margin-bottom: 20px;
+	margin-top: 3.7cm;
+	align-items: center;
+	transition: 0.5s;
+}
+
+footer .colb a:hover{
+	font-size: 20px;
+	color: red;
+}
+
+/*footer h4 for a different effect from h4*/
+footer h4{
+	font-size: 40px;
+	padding-bottom: 20px;
+}
+
+footer p{
+	font-size: 20px;
+	margin: 0 0 8px 0;
+}
+
+footer a{
+	font-size: 20px;
+	text-decoration:none;
+	color: #222;
+	margin-bottom: 10px;
+}
+
+.copyright{
+	width: 100%;
+	text-align: center;
+}
+
+.ending{
+	padding: 50px;
+	text-align: justify;
+}
+
+.ending h2{
+	color: black;
+}
+
+.brand1{
+	display: flex;	
+	align-items: center;
+	padding-left: 500px;
+}
+
+.brand2{
+	display: flex;	
+	align-items: center;
+	padding-left: 200px;
+}
+
+.sale{
+	height: fit-content;
+    width: 80px;
+    border: #71f465de solid;
+    border-radius: 5px 15px;
+    background-color: #71f465de;
+   	position: absolute;
+    margin-top: -380px;
+    padding: 10px;
+    text-align: center;
+}
+
+#feature .feature-box:hover .sale{
+	transition: 0.5s;
+ 	opacity: 0;
+}

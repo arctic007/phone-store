@@ -1,0 +1,228 @@
+<!DOCTYPE html>
+<html>
+<head>
+	<meta charset="utf-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+	<title>Contact</title>
+<!-- linking CSS file-->
+    <link rel="stylesheet" type="text/css" href="../css/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+
+<!--CSS internal link-->
+<style>
+body{
+   background-image: url("../images/image9.jpg");
+}
+/*main class container styling*/
+.container{
+    width: 700px;
+    background-color: #D6FAFC;
+    border-radius: 10px;
+    top: 50%;
+    left: 50%;
+    display: flex;
+    justify-content: center;
+    margin: 100px auto;
+    box-shadow: 10px 10px;
+}
+
+/*sub class box styling*/
+.box{
+    width: 500px;
+    height: auto;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+/*contact us styling*/
+h3{
+    font-size: 35px;
+    margin: 15px;
+}
+
+.name{
+    width: 100%;
+    margin-bottom: 15px;
+}
+/*input box styling*/
+.name input{
+    width: 100%;
+    padding: 20px 60px;
+    border: none;
+    font-size: 18px;
+    background-color: #eee;
+    border-radius: 40px;
+}
+
+.emaill{
+    width: 100%;
+    margin-bottom: 15px;
+}
+/*input box styling*/
+.emaill input{
+    width: 100%;
+    background-color: #eee;
+    padding: 20px 60px;
+    border: none;
+    font-size: 18px;
+    border-radius: 40px;
+}
+/*message styling*/
+.message-box{
+    width: 100%;
+    margin-bottom: 15px;
+}
+
+.message-box textarea{
+    width: 100%;
+    padding: 20px 60px;
+    border: none;
+    font-size: 18px;
+    background-color: #eee;
+    border-radius: 40px;
+}
+/*button of send styling*/
+.button{
+    width: 100%;
+    cursor: pointer;
+    margin-bottom: 20px;
+}
+
+.button button{
+    width: 100%;
+    padding: 10px;
+    font-size: 20px;
+    color: #fff;
+    background-color: #806bcd;
+    border: none;
+    border-radius: 40px;
+    cursor: pointer;
+}
+/*button styling hover*/
+.button button:hover{
+    background: #1E6D13;
+    color: white;
+}
+
+/*input box styling*/
+.message{
+    width: 100%;
+    margin-bottom: 60px;
+}
+/*Styling for alert msg displayed*/
+.message .success{
+    font-size: 20px;
+    color: green;
+    display: none;
+}
+/*Styling for alert msg displayed*/
+.message .empty{
+    font-size: 20px;
+    color: red;
+    display: none;
+}
+</style>
+
+</head>
+<body>
+<!-- header id for navbar -->
+	<section id="header" style="display: inline; ">
+		<div style="background-color: #E9FEFF"> <img src="../images/image1.png" width="800" height="150" style="margin-left:13cm; margin-top:0.3cm; margin-bottom: 0.2cm; box-shadow: 5px 10px 5px #B9D0D0;">
+		</div>
+
+		<div style="display: flex; background-color: #E7FFFF; box-shadow: 5px 10px 5px #EAEAEA; ">
+		<a href="index.html"><img src="../images/logo.png" style="width:210px; margin-top: -7cm;"></a>
+
+
+			<div id="sticky" style="margin-top: 0.7cm; margin-left: 30%;  margin-bottom: 0.5cm;">
+			<ul id="navbar">
+				<li><a href="../index.html">Home</a></li>
+				<li><a href="Products.html">Products</a></li>
+				<li><a href="Blog.html">Blog</a></li>
+				<li><a href="Research.html">Research</a></li>
+				<li><a href="Contact us.html">Contact us</a></li>
+			</ul>
+			</div>
+		</div>
+	</section>
+
+<!--contact form-->
+
+</head>
+<body>
+    <div class="container">
+        <div class="box">
+            <h3>Contact Us</h3>
+            <div class="name">
+                <input type="text" placeholder="Full Name" id="name">
+
+            </div>
+            <div class="emaill"> 
+                <input type="email" placeholder="Email" id="emaill">
+            </div>
+
+<!--msg box text area-->
+            <div class="message-box">
+                <textarea id="msg" cols="30" rows="10" 
+                placeholder="Message"></textarea>
+            </div>
+
+<!--alert message-->
+            <div class="button">
+                <button id="send" onclick="message()">Send</button><!--alert msg seen on the bottom-->
+            </div>
+            <div class="message">
+                <div class="success" id="success">
+                    Thank you! Your message was sent sucessfully
+                </div>
+                <div class="empty" id="empty">Feilds Cannot be Empty!</div>
+            </div>
+        </div>
+    </div>
+
+<!--Footer section-->
+		<hr>
+		<footer id="footer" class="section-p1" style="background-color: #E9FEFF";>
+		<div class="col">
+			<img class="logo" src="../images/logo.png" style="width:200px;	">
+			<h4>Contact Us</h4>
+			<p><strong>Address:</strong> Godawari, Lalitpur, Nepal</p>
+			<p><strong>Phone:</strong> +977-9810018075, 01-5560788</p>
+			<div class="follow">
+				<h4>Follow us on</h4>
+				<div class="icon">
+					<a href="https://www.facebook.com/" target="blank" class="fa fa-facebook"></a>
+					<a href="https://twitter.com/?lang=en" target="blank" class="fa fa-twitter"></a>
+					<a href="https://www.pinterest.com/" target="blank" class="fa fa-pinterest"></a>
+					<a href="https://www.instagram.com/?hl=en" target="blank" class="fa fa-instagram"></a>
+				</div>
+			</div>
+		</div>
+
+		<div class="cola">
+			<h4> About Us</h4>
+			<p>Mobile for you is a website built for the users. It's main purpose is to make your search  <br>easy and reliable. our company serves you with discounts like no other. We have the best<br> and latest products. We have a variety of mobile brands that you can choose from. Be sure<br> to send us your feedbacks and connect with us through the given links. </p>
+		</div>
+
+		<div class="colb">
+			<h4>Quick Links</h4>
+			<a href="../index.html">Home</a>
+			<a href="Products.html">Products</a>
+			<a href="Blog.html">Blog</a>
+			<a href="Research.html">Research</a>
+			<a href="contact us.html">Contact us</a>
+		</div>
+
+		<div class="copyright">
+			<p>&copy; 2022 Mobile for you. All rights reserved.</p>
+		</div>
+	</footer>
+
+<!--java script linking-->
+<script src="../js/script.js">
+ 
+
+</script>
+</body>
+</html>
